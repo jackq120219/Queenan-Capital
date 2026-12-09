@@ -18,7 +18,7 @@ const notes = [
   {
     company: 'Prudent Systems',
     title: 'A focus on financial decision systems',
-    body: 'Our current development focus is Prudent Systems, a financial decision-support application. COEUS advances the underlying research and engineering, while Endeavour develops computation and verification technology for integration and potential independent commercialization. Product validation and commercial testing remain ahead.',
+    body: 'Our current development focus is Prudent Systems, a proposed computational technology brand of Queenan Capital LLC. Endeavour is its first application, a financial software assurance workbench. COEUS remains our internal research and engineering program. Product validation and commercial testing remain ahead.',
   },
   {
     company: 'Queenan Capital',
