@@ -18,12 +18,14 @@ export const metadata: Metadata = {
     default: 'Queenan Capital | Independent Holding Company',
     template: '%s | Queenan Capital',
   },
-  description: 'Queenan Capital is an independent holding company based in Chicago, focused on industry research, long-term ownership, and internally developed operating businesses.',
+  description: 'Queenan Capital is an independent holding company based in Chicago, focused on financial decision systems, computational research and long-term business ownership.',
   keywords: [
     'Queenan Capital',
     'holding company',
     'Chicago holding company',
     'operating businesses',
+    'Prudent Systems',
+    'financial computation',
     'Waterline Intel',
     'COEUS',
     'Queenan Alpha',
@@ -59,7 +61,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Queenan Capital | Independent Holding Company',
-    description: 'Queenan Capital is an independent holding company based in Chicago, focused on research, long-term ownership, and operating businesses.',
+    description: 'Queenan Capital is an independent holding company based in Chicago, focused on financial decision systems, computational research and long-term business ownership.',
     url: 'https://www.queenancapital.com/',
     siteName: 'Queenan Capital',
     locale: 'en_US',
@@ -76,7 +78,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Queenan Capital | Independent Holding Company',
-    description: 'Queenan Capital is an independent holding company based in Chicago, focused on research, long-term ownership, and operating businesses.',
+    description: 'Queenan Capital is an independent holding company based in Chicago, focused on financial decision systems, computational research and long-term business ownership.',
     images: ['/opengraph-image'],
   },
 };
@@ -100,7 +102,7 @@ const queenanStructuredData = {
       name: 'Queenan Capital',
       url: 'https://www.queenancapital.com/',
       logo: 'https://www.queenancapital.com/queenan-favicon.png',
-      description: 'Queenan Capital is an independent holding company based in Chicago, focused on industry research, long-term ownership, and internally developed operating businesses.',
+      description: 'Queenan Capital is an independent holding company based in Chicago, focused on financial decision systems, computational research and long-term business ownership.',
       foundingDate: '2026-10-08',
       foundingLocation: {
         '@type': 'Place',
@@ -119,7 +121,8 @@ const queenanStructuredData = {
         'logistics decision support',
         'software engineering research',
         'quantitative market research',
-        'API product exploration',
+        'financial computation and verification',
+        'financial decision systems',
       ],
       subOrganization: [
         {
