@@ -19,7 +19,7 @@ test('production metadata stays on the canonical Queenan Capital domain', () => 
   assert.match(layout, /\/favicon\.png/);
 });
 
-test('original site identity and prominent Waterline section remain', () => {
+test('original identity and earlier Waterline section remain', () => {
   assert.match(home, /className="masthead"/);
   assert.match(home, /className="waterline-section"/);
   assert.match(home, /https:\/\/waterlineintel\.com/);
@@ -33,14 +33,17 @@ test('outdated oversized content and duplicate dashboard are removed', () => {
 });
 
 test('new initiatives have honest maturity descriptions', () => {
-  for (const name of ['Waterline Intel','COEUS','Queenan Alpha','Project Endeavour']) {
+  for (const name of ['Prudent Systems','Waterline Intel','COEUS','Queenan Alpha','Project Endeavour']) {
     assert.ok(companies.includes(name), name);
     assert.ok(portfolio.includes(name), name);
   }
   assert.match(portfolio, /Experimental/);
-  assert.match(portfolio, /Early exploration/);
+  assert.match(portfolio, /Technical development/);
+  assert.match(portfolio, /commercial validation/);
   assert.match(orbit, /COEUS/);
-  assert.match(orbit, /Queenan Alpha/);
+  assert.match(orbit, /name: 'Prudent Systems'/);
+  assert.match(orbit, /name: 'Endeavour'/);
+  assert.match(orbit, /Queenan Alpha remain in the broader portfolio/);
 });
 
 test('first letter is dated, linked, and avoids fintech launch claims', () => {
@@ -54,4 +57,14 @@ test('first letter is dated, linked, and avoids fintech launch claims', () => {
 
 test('emoji-style external-link arrows do not return to the homepage', () => {
   assert.equal(home.includes('↗'), false);
+});
+
+test('Prudent is featured before the earlier operating project', () => {
+  assert.ok(home.indexOf('id="prudent"') >= 0);
+  assert.ok(home.indexOf('id="prudent"') < home.indexOf('id="waterline"'));
+  for (const source of [home, portfolio, orbit, companies]) {
+    assert.match(source, /https:\/\/prudent\.systems\//);
+  }
+  assert.match(home, /Technical and commercial validation are ongoing/);
+  assert.match(layout, /'Prudent Systems'/);
 });
