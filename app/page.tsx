@@ -334,11 +334,11 @@ export default function Home() {
 
           <div className="masthead-bottom">
             <p className="masthead-line">
-              Building software, intelligence systems, and businesses for the long term.
+              Building technology and businesses for the long term.
             </p>
             <div className="masthead-note">
               <span className="red-rule" aria-hidden="true" />
-              <p>Our current work combines software engineering, applied data research and practical products with a long-term ownership philosophy.</p>
+              <p>Our current focus is financial decision systems, computational research and the development of proprietary technology, guided by a long-term ownership philosophy.</p>
             </div>
           </div>
         </section>
@@ -400,7 +400,7 @@ export default function Home() {
             <h2>Find the operating problem. Understand it. Build something useful.</h2>
             <div className="mission-copy">
               <p className="mission-lead">
-                Queenan Capital exists to identify practical information and operating problems that are still harder to solve than they should be.
+                Queenan Capital develops technology to solve difficult operating problems. Our current focus is making complex financial analysis more useful, efficient and verifiable.
               </p>
               <div className="mission-principles">
                 <div><span>01</span>Evidence before conviction</div>
@@ -411,9 +411,27 @@ export default function Home() {
           </div>
         </section>
 
+        <section id="prudent" className="mission-section" aria-labelledby="prudent-title">
+          <div className="mission-kicker">04 / CURRENT FOCUS · FINANCIAL TECHNOLOGY</div>
+          <div className="mission-grid">
+            <h2 id="prudent-title">Prudent Systems.</h2>
+            <div className="mission-copy">
+              <p className="mission-lead">Computational technology for examining financial calculations against explicit mathematical references.</p>
+              <p style={{lineHeight:1.7,color:'#67615b'}}>Prudent Systems is our proposed computational technology brand. Endeavour is its first application, a financial software assurance workbench in development. COEUS is our internal research and engineering program.</p>
+              <div className="mission-principles">
+                <div><span>01</span>Prudent Systems / Computational technology brand</div>
+                <div><span>02</span>COEUS / Research and engineering</div>
+                <div><span>03</span>Endeavour / Financial software assurance</div>
+              </div>
+              <p style={{fontSize:'.8rem',lineHeight:1.65,color:'#67615b'}}>In development. Technical and commercial validation are ongoing.</p>
+              <p style={{fontSize:'.8rem',lineHeight:1.65,color:'#67615b'}}>Product access is currently limited to review and validation.</p>
+            </div>
+          </div>
+        </section>
+
         <section id="waterline" className="waterline-section">
           <div className="waterline-top">
-            <span>04A / OPERATING PROJECT</span>
+            <span>05 / EARLIER OPERATING PROJECT</span>
             <span className="live-dot"><i /> LIVE</span>
           </div>
 
@@ -495,7 +513,7 @@ export default function Home() {
 
           <div className="about-right">
             <p className="about-lead">
-              Founded in Chicago in 2026, Queenan Capital is building useful software and data systems. Waterline Intel is our commercial product; COEUS, Queenan Alpha and Project Endeavour advance our research, engineering and API capabilities.
+              Founded in Chicago in 2026, Queenan Capital is an independent holding company. Our current technology focus is Prudent Systems, with Endeavour as its first application and COEUS as our internal research and engineering program. Waterline Intel and Queenan Alpha remain earlier portfolio initiatives.
             </p>
             <div className="about-data">
               <div><span>Founded</span><strong>2026</strong></div>

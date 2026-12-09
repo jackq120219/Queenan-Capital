@@ -6,7 +6,7 @@ import { usePathname } from 'next/navigation';
 import styles from './venture-orbit-v2.module.css';
 
 type Venture = {
-  key: 'waterline' | 'coeus' | 'alpha' | 'ownership';
+  key: 'prudent' | 'coeus' | 'endeavour' | 'ownership';
   short: string;
   name: string;
   status: string;
@@ -21,25 +21,25 @@ type Venture = {
 
 const ventures: Venture[] = [
   {
-    key: 'waterline',
-    short: 'WI',
-    name: 'Waterline Intel',
-    status: 'Operating project',
-    lead: 'Great Lakes freight intelligence for planning movements, comparing route economics, finding capacity signals, and making better logistics decisions before freight is committed.',
-    type: 'Logistics intelligence',
-    focus: 'Great Lakes freight',
-    horizon: 'Build + expand',
-    href: 'https://waterlineintel.com',
-    action: 'Visit Waterline',
-    stage: 'operating',
+    key: 'prudent',
+    short: 'PS',
+    name: 'Prudent Systems',
+    status: 'In development',
+    lead: 'A proposed Queenan Capital technology brand focused on examining financial calculations against explicit mathematical references. Endeavour is its first application.',
+    type: 'Computational technology brand',
+    focus: 'Financial applications',
+    horizon: 'Build + validate',
+    href: '/companies',
+    action: 'Explore Prudent Systems',
+    stage: 'development',
   },
   {
     key: 'coeus',
     short: 'CO',
     name: 'COEUS',
     status: 'In development',
-    lead: 'An AI software workspace bringing together local models, knowledge tools, grounded research, and supervised engineering workflows to make technical work more capable and repeatable.',
-    type: 'AI software platform',
+    lead: 'Our internal research and engineering program, developing and evaluating technology intended to support Prudent Systems and Endeavour.',
+    type: 'Research and engineering',
     focus: 'Local AI + engineering',
     horizon: 'Build + verify',
     href: '/companies',
@@ -47,16 +47,16 @@ const ventures: Venture[] = [
     stage: 'development',
   },
   {
-    key: 'alpha',
-    short: 'QA',
-    name: 'Queenan Alpha',
-    status: 'Experimental',
-    lead: 'A quantitative software research system combining market-data infrastructure, signal analysis, predictive models, backtesting, and risk-aware execution tooling.',
-    type: 'Quantitative software',
-    focus: 'Data + model systems',
-    horizon: 'Research + test',
+    key: 'endeavour',
+    short: 'EN',
+    name: 'Endeavour',
+    status: 'Technical development',
+    lead: 'The first application of Prudent Systems, a developing financial software assurance workbench for numerical reference comparison and exception reporting.',
+    type: 'Computational technology',
+    focus: 'Computation + verification',
+    horizon: 'Research + validate',
     href: '/companies',
-    action: 'About Queenan Alpha',
+    action: 'About Endeavour',
     stage: 'development',
   },
   {
@@ -78,9 +78,9 @@ const companyVentures = ventures.filter((venture) => venture.key !== 'ownership'
 const ownership = ventures.find((venture) => venture.key === 'ownership')!;
 
 const paths: Record<string, string> = {
-  waterline: 'M500 326 C420 268 334 191 229 188',
+  prudent: 'M500 326 C420 268 334 191 229 188',
   coeus: 'M500 326 C596 245 675 184 790 186',
-  alpha: 'M500 326 C420 401 344 503 243 521',
+  endeavour: 'M500 326 C420 401 344 503 243 521',
 };
 
 export default function VentureOrbit() {
@@ -133,7 +133,7 @@ export default function VentureOrbit() {
       <div className={styles.head}>
         <div>
           <div className={styles.kicker}>Operating field / Queenan Capital</div>
-          <div className={styles.signal}><i /> One operating product · Two software research systems</div>
+          <div className={styles.signal}><i /> Financial applications · Research · Computation</div>
         </div>
         <div>
           <h2 id="venture-orbit-title">Built to move. <em>Built to compound.</em></h2>
@@ -169,7 +169,7 @@ export default function VentureOrbit() {
               <g key={venture.key} className={activeKey === venture.key ? styles.pathActive : styles.pathDormant}>
                 <path className={styles.livePath} d={paths[venture.key]} pathLength="100" />
                 <circle className={styles.particle} r="3.4">
-                  <animateMotion dur={venture.key === 'waterline' ? '6s' : venture.key === 'coeus' ? '6.8s' : '7.5s'} repeatCount="indefinite" path={paths[venture.key]} />
+                  <animateMotion dur={venture.key === 'prudent' ? '6s' : venture.key === 'coeus' ? '6.8s' : '7.5s'} repeatCount="indefinite" path={paths[venture.key]} />
                 </circle>
               </g>
             ))}
@@ -182,7 +182,7 @@ export default function VentureOrbit() {
           </button>
 
           {companyVentures.map((venture, index) => (
-            <div key={venture.key} className={`${styles.cluster} ${styles[venture.key === 'waterline' ? 'waterline' : venture.key === 'coeus' ? 'expense' : 'gage']}`}>
+            <div key={venture.key} className={`${styles.cluster} ${styles[venture.key === 'prudent' ? 'waterline' : venture.key === 'coeus' ? 'expense' : 'gage']}`}>
               <button
                 type="button"
                 className={`${styles.node} ${activeKey === venture.key ? styles.nodeActive : ''}`}
@@ -239,7 +239,7 @@ export default function VentureOrbit() {
 
       <div className={styles.disclosure}>
         <span>OPERATING DISCIPLINE</span>
-        <p>Waterline Intel is our commercial product. COEUS, Queenan Alpha and Project Endeavour extend our software, data and research capabilities at different stages of development.</p>
+        <p>Prudent Systems is our proposed technology brand; Endeavour is its first application and COEUS is our internal research program. Waterline Intel and Queenan Alpha remain in the broader portfolio.</p>
       </div>
     </section>,
     mount,
