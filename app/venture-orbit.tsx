@@ -25,11 +25,11 @@ const ventures: Venture[] = [
     short: 'PS',
     name: 'Prudent Systems',
     status: 'In development',
-    lead: 'A financial decision-support application being developed around rigorous modeling, scenario evaluation and useful, examinable results.',
-    type: 'Financial decision systems',
+    lead: 'A proposed Queenan Capital technology brand focused on examining financial calculations against explicit mathematical references. Endeavour is its first application.',
+    type: 'Computational technology brand',
     focus: 'Financial applications',
     horizon: 'Build + validate',
-    href: 'https://prudent.systems/',
+    href: '/companies',
     action: 'Explore Prudent Systems',
     stage: 'development',
   },
@@ -51,7 +51,7 @@ const ventures: Venture[] = [
     short: 'EN',
     name: 'Endeavour',
     status: 'Technical development',
-    lead: 'Financial computation and verification technology, intended to support Prudent Systems and potential standalone commercial offerings.',
+    lead: 'The first application of Prudent Systems, a developing financial software assurance workbench for numerical reference comparison and exception reporting.',
     type: 'Computational technology',
     focus: 'Computation + verification',
     horizon: 'Research + validate',
@@ -239,7 +239,7 @@ export default function VentureOrbit() {
 
       <div className={styles.disclosure}>
         <span>OPERATING DISCIPLINE</span>
-        <p>Prudent Systems, COEUS and Endeavour form our current technology focus. Waterline Intel and Queenan Alpha remain in the broader portfolio.</p>
+        <p>Prudent Systems is our proposed technology brand; Endeavour is its first application and COEUS is our internal research program. Waterline Intel and Queenan Alpha remain in the broader portfolio.</p>
       </div>
     </section>,
     mount,
