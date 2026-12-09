@@ -4,12 +4,12 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: { absolute: 'Current Initiatives | Queenan Capital' },
   description:
-    'Explore the software, intelligence and data systems behind Waterline Intel, COEUS, Queenan Alpha and Project Endeavour.',
+    'Explore Prudent Systems, COEUS, Endeavour, Waterline Intel and Queenan Alpha.',
   alternates: { canonical: 'https://www.queenancapital.com/companies' },
   openGraph: {
     title: 'Operating Companies | Queenan Capital',
     description:
-      'Waterline Intel is our commercial product; COEUS, Queenan Alpha and Project Endeavour develop software, data infrastructure and applied research.',
+      'Our current focus is Prudent Systems and the research and computation behind it, alongside earlier operating and research initiatives.',
     url: 'https://www.queenancapital.com/companies',
     siteName: 'Queenan Capital',
     type: 'website',
@@ -17,6 +17,15 @@ export const metadata: Metadata = {
 };
 
 const companies = [
+  {
+    name: 'Prudent Systems',
+    href: 'https://prudent.systems/',
+    logo: null,
+    category: 'Financial decision systems · In development',
+    description: 'A developing financial decision-support application that brings rigorous analysis and computational research into practical user workflows. Product and commercial validation are ongoing.',
+    focus: 'Financial modeling, scenario evaluation and decision support',
+    operatingQuestion: 'How can financial teams make complex decisions with more useful and defensible analysis?',
+  },
   {
     name: 'Waterline Intel',
     href: 'https://waterlineintel.com/',
@@ -31,7 +40,7 @@ const companies = [
     href: null,
     logo: null,
     category: 'AI software platform · In development',
-    description: 'An internal AI software and engineering platform combining local models, research tools, knowledge workflows and supervised coding missions. Designed to help our teams investigate, build and verify technical work.',
+    description: 'An internal research and engineering program intended to develop and verify technology for applications including Prudent Systems and Endeavour. Autonomous research reliability remains an active development goal.',
     focus: 'AI-assisted research, software engineering and workflow automation',
     operatingQuestion: 'How can connected tools turn research and code into reliable, repeatable workflows?',
   },
@@ -48,10 +57,10 @@ const companies = [
     name: 'Project Endeavour',
     href: null,
     logo: null,
-    category: 'API development · Early exploration',
-    description: 'An early-stage software initiative exploring focused APIs, developer-facing data tools and information products for commercially important workflows.',
-    focus: 'Useful APIs and developer-focused data infrastructure',
-    operatingQuestion: 'Which information problem would customers actually pay to solve?',
+    category: 'Financial computation · Technical development',
+    description: 'A technology initiative developing financial computation and independently verifiable results, intended for integration into Prudent Systems and potential standalone commercial use. Technical and commercial validation continue.',
+    focus: 'Financial computation, optimization and verification',
+    operatingQuestion: 'How can financial computations be made more efficient and reproducible?',
   },
 ];
 
