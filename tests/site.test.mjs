@@ -63,7 +63,8 @@ test('Prudent is featured before the earlier operating project', () => {
   assert.ok(home.indexOf('id="prudent"') >= 0);
   assert.ok(home.indexOf('id="prudent"') < home.indexOf('id="waterline"'));
   for (const source of [home, portfolio, orbit, companies]) {
-    assert.match(source, /https:\/\/prudent\.systems\//);
+    assert.match(source, /first application/);
+    assert.doesNotMatch(source, /https:\/\/prudent\.systems\//);
   }
   assert.match(home, /Technical and commercial validation are ongoing/);
   assert.match(layout, /'Prudent Systems'/);
