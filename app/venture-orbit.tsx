@@ -6,7 +6,7 @@ import { usePathname } from 'next/navigation';
 import styles from './venture-orbit-v2.module.css';
 
 type Venture = {
-  key: 'prudent' | 'coeus' | 'endeavour' | 'ownership';
+  key: 'prudent' | 'coeus' | 'endeavour' | 'waterline' | 'ownership';
   short: string;
   name: string;
   status: string;
@@ -60,6 +60,19 @@ const ventures: Venture[] = [
     stage: 'development',
   },
   {
+    key: 'waterline',
+    short: 'WI',
+    name: 'Waterline Intel',
+    status: 'Operating product',
+    lead: 'Our original freight intelligence product, helping shippers examine routes, market information and logistics decisions.',
+    type: 'Freight intelligence',
+    focus: 'Shipping decision support',
+    horizon: 'Maintain + develop',
+    href: 'https://waterlineintel.com/',
+    action: 'Visit Waterline Intel',
+    stage: 'operating',
+  },
+  {
     key: 'ownership',
     short: 'OWN',
     name: 'Long-term ownership',
@@ -74,13 +87,21 @@ const ventures: Venture[] = [
   },
 ];
 
-const companyVentures = ventures.filter((venture) => venture.key !== 'ownership');
+const companyVentures = ventures.filter((venture): venture is Venture & { key: Exclude<Venture['key'], 'ownership'> } => venture.key !== 'ownership');
 const ownership = ventures.find((venture) => venture.key === 'ownership')!;
 
-const paths: Record<string, string> = {
-  prudent: 'M500 326 C420 268 334 191 229 188',
-  coeus: 'M500 326 C596 245 675 184 790 186',
-  endeavour: 'M500 326 C420 401 344 503 243 521',
+const paths: Record<Exclude<Venture['key'], 'ownership'>, string> = {
+  prudent: 'M500 312 C430 240 320 170 240 162',
+  coeus: 'M500 312 C570 240 680 170 760 162',
+  endeavour: 'M500 312 C430 385 320 455 240 455',
+  waterline: 'M500 312 C570 385 680 455 760 455',
+};
+
+const positions = {
+  prudent: styles.prudentNode,
+  coeus: styles.coeusNode,
+  endeavour: styles.endeavourNode,
+  waterline: styles.waterlineNode,
 };
 
 export default function VentureOrbit() {
@@ -133,7 +154,7 @@ export default function VentureOrbit() {
       <div className={styles.head}>
         <div>
           <div className={styles.kicker}>Operating field / Queenan Capital</div>
-          <div className={styles.signal}><i /> Financial applications · Research · Computation</div>
+          <div className={styles.signal}><i /> Financial technology · Research · Freight intelligence</div>
         </div>
         <div>
           <h2 id="venture-orbit-title">Built to move. <em>Built to compound.</em></h2>
@@ -173,8 +194,8 @@ export default function VentureOrbit() {
                 </circle>
               </g>
             ))}
-            <path className={styles.ownershipPath} d="M500 326 C630 395 760 479 920 474" />
-            <path className={styles.ownershipTail} d="M920 474 C958 500 1005 532 1065 562" />
+            <path className={styles.ownershipPath} d="M500 312 C510 410 490 505 500 572" />
+            <path className={styles.ownershipTail} d="M500 572 C500 605 500 635 500 665" />
           </svg>
 
           <button type="button" className={styles.core} onClick={() => setActiveKey(null)} aria-label="Clear selected company">
@@ -182,7 +203,7 @@ export default function VentureOrbit() {
           </button>
 
           {companyVentures.map((venture, index) => (
-            <div key={venture.key} className={`${styles.cluster} ${styles[venture.key === 'prudent' ? 'waterline' : venture.key === 'coeus' ? 'expense' : 'gage']}`}>
+            <div key={venture.key} className={`${styles.cluster} ${positions[venture.key]}`}>
               <button
                 type="button"
                 className={`${styles.node} ${activeKey === venture.key ? styles.nodeActive : ''}`}
@@ -210,7 +231,14 @@ export default function VentureOrbit() {
             <small>{ownership.status}</small>
           </button>
 
-          {active && (
+          <div className={styles.legend} aria-hidden="true">
+            <span><i className={styles.legendLive} /> Current initiative</span>
+            <span><i className={styles.legendCapital} /> Capital connection</span>
+            <span><i className={styles.legendOpen} /> Ownership path / open tail</span>
+          </div>
+        </div>
+
+        {active && (
             <article className={styles.inspector} aria-live="polite">
               <div className={styles.inspectorTop}>
                 <span className={styles.eyebrow}>{active.stage === 'mandate' ? 'Ownership mandate' : active.stage === 'development' ? 'Research and development' : 'Operating product'}</span>
@@ -229,17 +257,11 @@ export default function VentureOrbit() {
             </article>
           )}
 
-          <div className={styles.legend} aria-hidden="true">
-            <span><i className={styles.legendLive} /> Current initiative</span>
-            <span><i className={styles.legendCapital} /> Capital connection</span>
-            <span><i className={styles.legendOpen} /> Ownership path / open tail</span>
-          </div>
-        </div>
       </div>
 
       <div className={styles.disclosure}>
         <span>OPERATING DISCIPLINE</span>
-        <p>Prudent Systems is our proposed technology brand; Endeavour is its first application and COEUS is our internal research program. Waterline Intel and Queenan Alpha remain in the broader portfolio.</p>
+        <p>Prudent Systems is our proposed technology brand; Endeavour is its first application and COEUS is our internal research program. Waterline Intel remains an operating product; Queenan Alpha remains in the broader portfolio.</p>
       </div>
     </section>,
     mount,
