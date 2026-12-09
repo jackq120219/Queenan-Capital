@@ -3,7 +3,7 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: { absolute: 'Queenan Capital | Independent Holding Company in Chicago' },
-  description: 'Queenan Capital is an independent holding company based in Chicago and developing Waterline Intel alongside internal intelligence, quantitative research and API experiments.',
+  description: 'Queenan Capital is an independent holding company based in Chicago and developing financial decision systems, computational technology and operating products.',
   alternates: {
     canonical: 'https://www.queenancapital.com/company',
   },
@@ -22,10 +22,11 @@ const cardStyle: React.CSSProperties = {
 };
 
 const operatingCompanies = [
+  { name: 'Prudent Systems', href: 'https://prudent.systems/', copy: 'Financial decision-support application in development, drawing on internal research and computation.' },
   { name: 'Waterline Intel', href: 'https://waterlineintel.com/', copy: 'Commercial freight intelligence and logistics decision support.' },
-  { name: 'COEUS', href: null, copy: 'An AI software and engineering workspace for research, local models and supervised technical workflows.' },
+  { name: 'COEUS', href: null, copy: 'Internal research and engineering program developing and verifying technology.' },
   { name: 'Queenan Alpha', href: null, copy: 'Quantitative software developing market-data pipelines, predictive models and backtesting tools.' },
-  { name: 'Project Endeavour', href: null, copy: 'Early-stage API and data-product software research.' },
+  { name: 'Project Endeavour', href: null, copy: 'Financial computation and verification technology in development.' },
 ];
 
 export default function CompanyPage() {
@@ -53,7 +54,7 @@ export default function CompanyPage() {
             <h1 style={{ margin: 0, fontFamily: 'Georgia, Times New Roman, serif', fontWeight: 400, fontSize: 'clamp(3.4rem,7vw,7rem)', lineHeight: .94, letterSpacing: '-.05em' }}>Queenan Capital</h1>
           </div>
           <p style={{ margin: 0, fontFamily: 'Georgia, Times New Roman, serif', fontSize: 'clamp(1.25rem,2vw,1.8rem)', lineHeight: 1.45 }}>
-            Queenan Capital is an independent holding company based in Chicago. Its work centers on software, data systems and useful operating products, alongside a long-term commitment to disciplined business ownership.
+            Queenan Capital is an independent holding company based in Chicago. Its current development focus is financial decision systems and computational technology, alongside a long-term commitment to disciplined business ownership.
           </p>
         </section>
 
@@ -73,7 +74,7 @@ export default function CompanyPage() {
         </section>
 
         <section style={{ marginTop: 88, borderTop: '1px solid #151515', paddingTop: 32 }}>
-          <div style={{ color: '#6f2934', fontSize: 11, fontWeight: 800, letterSpacing: '.14em', textTransform: 'uppercase', marginBottom: 24 }}>Operating companies</div>
+          <div style={{ color: '#6f2934', fontSize: 11, fontWeight: 800, letterSpacing: '.14em', textTransform: 'uppercase', marginBottom: 24 }}>Current initiatives</div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(240px,1fr))', gap: 28 }}>
             {operatingCompanies.map((company) => (
               <div key={company.name} style={{ ...cardStyle, color: 'inherit', textDecoration: 'none', display: 'block' }}>
