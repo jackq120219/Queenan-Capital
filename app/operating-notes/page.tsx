@@ -16,6 +16,11 @@ export const metadata: Metadata = {
 
 const notes = [
   {
+    company: 'Prudent Systems',
+    title: 'A focus on financial decision systems',
+    body: 'Our current development focus is Prudent Systems, a financial decision-support application. COEUS advances the underlying research and engineering, while Endeavour develops computation and verification technology for integration and potential independent commercialization. Product validation and commercial testing remain ahead.',
+  },
+  {
     company: 'Queenan Capital',
     title: 'Building for the Long Term',
     body: 'Our first corporate letter sets out the holding company’s purpose, operating principles, long-term financial objective and current areas of work.',
@@ -33,7 +38,7 @@ const notes = [
   {
     company: 'Research initiatives',
     title: 'Queenan Alpha and Project Endeavour',
-    body: 'Queenan Alpha is developing quantitative research software for market data, model testing and risk evaluation. Endeavour is exploring focused APIs and developer-facing data tools.'
+    body: 'Queenan Alpha is developing quantitative research software for market data, model testing and risk evaluation. Endeavour is developing financial computation and verification technology.'
   },
 ];
 
@@ -49,7 +54,7 @@ export default function OperatingNotesPage() {
 
         <header style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(280px,1fr))', gap: '8vw', alignItems: 'end' }}>
           <div>
-            <div style={{ color: '#6f2934', fontSize: 11, fontWeight: 800, letterSpacing: '.14em', textTransform: 'uppercase', marginBottom: 18 }}>November 2026 / Operating notes</div>
+            <div style={{ color: '#6f2934', fontSize: 11, fontWeight: 800, letterSpacing: '.14em', textTransform: 'uppercase', marginBottom: 18 }}>December 2026 / Operating notes</div>
             <h1 style={{ margin: 0, fontFamily: 'Georgia, Times New Roman, serif', fontWeight: 400, fontSize: 'clamp(3.4rem,7vw,7rem)', lineHeight: .94, letterSpacing: '-.05em' }}>What is actually being built.</h1>
           </div>
           <p style={{ margin: 0, color: '#5f5953', lineHeight: 1.75 }}>
