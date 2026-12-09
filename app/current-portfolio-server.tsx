@@ -3,6 +3,17 @@ import styles from './current-portfolio-server.module.css';
 
 const portfolio = [
   {
+    code: 'PS',
+    name: 'Prudent Systems',
+    category: 'Financial decision systems',
+    question: 'How can financial teams evaluate complex decisions with greater confidence?',
+    evidence: 'Financial models · scenario analysis · verifiable results',
+    stage: 'In development · commercial validation',
+    stageNote: 'Prudent Systems is being developed as the user-facing application for financial analysis and decision support, drawing on research and computation from COEUS and Endeavour. Product and commercial validation are underway.',
+    surface: 'Financial modeling · scenario evaluation · decision workflows',
+    href: 'https://prudent.systems/',
+  },
+  {
     code: 'WI',
     name: 'Waterline Intel',
     category: 'Freight intelligence',
@@ -20,7 +31,7 @@ const portfolio = [
     question: 'How can AI tools make research and software development more capable and repeatable?',
     evidence: 'Local AI · knowledge workflows · code verification',
     stage: 'In development',
-    stageNote: 'COEUS is our internal AI software workspace under active development, connecting local models, research tools, knowledge systems and supervised engineering workflows. Reliability and task execution remain active engineering goals.',
+    stageNote: 'COEUS is our internal research and engineering program, developing and evaluating computational methods and software capabilities intended to support products including Prudent Systems and Endeavour. Autonomous execution and reliability remain engineering goals.',
     surface: 'Local AI · research workspace · engineering missions · verification',
     href: null,
   },
@@ -38,12 +49,12 @@ const portfolio = [
   {
     code: 'EN',
     name: 'Project Endeavour',
-    category: 'API software and data products',
-    question: 'Where can a focused API solve a commercially valuable problem?',
-    evidence: 'Opportunity research · prototypes',
-    stage: 'Early exploration',
-    stageNote: 'Endeavour is early-stage development and market research into focused APIs and developer-facing data products, with product and commercial validation still underway.',
-    surface: 'API prototypes · data packaging · developer workflows · distribution research',
+    category: 'Financial computation and verification',
+    question: 'How can complex financial computations be made more efficient and independently verifiable?',
+    evidence: 'Computational research · reproducible verification',
+    stage: 'Technical development',
+    stageNote: 'Endeavour develops financial computation and verification technology, with a focus on reproducible results and computational efficiency. The goal is to support both Prudent Systems and standalone commercial technology offerings; validation continues.',
+    surface: 'Financial computation · optimization · verification · developer integration',
     href: null,
   },
 ];
@@ -54,7 +65,7 @@ export default function CurrentPortfolioServer() {
       <div className={styles.kicker}>04 / CURRENT INITIATIVES</div>
       <div className={styles.head}>
         <h2 id="portfolio-title">Current work. One operating discipline.</h2>
-        <p>We build software and data systems around real operating problems. Each initiative is shown at its current stage, from commercial delivery to internal engineering and research.</p>
+        <p>Our current development focus is financial decision systems and the underlying computational technology. Earlier initiatives remain part of our portfolio, with each described at its actual stage.</p>
       </div>
 
       <div className={styles.table}>
