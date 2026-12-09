@@ -155,3 +155,36 @@
 .ownershipSatellite:hover::before,.ownershipSatellite:focus-visible::before{
   border-color:rgba(201,154,102,.62)!important;
 }
+
+/* December 2026: four initiatives, distinct from the ownership mandate. */
+.prudentNode,.coeusNode,.endeavourNode,.waterlineNode{
+  position:absolute;right:auto;bottom:auto;transform:translate(-50%,-50%);
+}
+.prudentNode{left:24%;top:25%}
+.coeusNode{left:76%;top:25%}
+.endeavourNode{left:24%;top:70%}
+.waterlineNode{left:76%;top:70%}
+.core{top:48%}
+.ownershipSatellite{left:50%;right:auto;top:88%;bottom:auto;transform:translate(-50%,-50%)}
+.ownershipSatellite:hover,.ownershipSatellite:focus-visible{transform:translate(-50%,-50%) scale(1.05)}
+.inspector{position:relative;left:auto;right:auto;bottom:auto;transform:none;width:min(100%,760px);margin:12px auto 0}
+@media(max-width:780px){
+  .stage{height:760px;min-height:760px}
+  .cluster{width:148px!important;height:148px!important}
+  .node{width:128px!important;height:128px!important;padding:12px}
+  .node strong{font-size:1.65rem}
+  .nodeName{font-size:.56rem}
+  .nodeIndex{top:15px;left:26px}
+  .status{font-size:.35rem;letter-spacing:.08em}
+  .core{width:144px;height:144px}
+  .prudentNode,.endeavourNode{left:25%}
+  .coeusNode,.waterlineNode{left:75%}
+  .ownershipSatellite{width:96px!important;height:96px!important;min-width:96px!important;min-height:96px!important}
+}
+@media(max-width:360px){
+  .cluster{width:132px!important;height:132px!important}
+  .node{width:112px!important;height:112px!important}
+  .nodeName{font-size:.51rem}
+  .nodeIndex{top:12px;left:22px}
+  .node::after{inset:7px!important}
+}
