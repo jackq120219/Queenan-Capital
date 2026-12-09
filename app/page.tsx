@@ -416,15 +416,15 @@ export default function Home() {
           <div className="mission-grid">
             <h2 id="prudent-title">Prudent Systems.</h2>
             <div className="mission-copy">
-              <p className="mission-lead">Financial decision systems built around rigorous analysis, useful computation and results that can be examined.</p>
-              <p style={{lineHeight:1.7,color:'#67615b'}}>Prudent is our developing application for financial decision-making. COEUS advances the research and engineering behind our technologies, while Endeavour develops financial computation and verification capabilities for integration and potential standalone commercialization.</p>
+              <p className="mission-lead">Computational technology for examining financial calculations against explicit mathematical references.</p>
+              <p style={{lineHeight:1.7,color:'#67615b'}}>Prudent Systems is our proposed computational technology brand. Endeavour is its first application, a financial software assurance workbench in development. COEUS is our internal research and engineering program.</p>
               <div className="mission-principles">
-                <div><span>01</span>Prudent Systems / Financial decision applications</div>
+                <div><span>01</span>Prudent Systems / Computational technology brand</div>
                 <div><span>02</span>COEUS / Research and engineering</div>
-                <div><span>03</span>Endeavour / Computation and verification</div>
+                <div><span>03</span>Endeavour / Financial software assurance</div>
               </div>
               <p style={{fontSize:'.8rem',lineHeight:1.65,color:'#67615b'}}>In development. Technical and commercial validation are ongoing.</p>
-              <a href="https://prudent.systems/" target="_blank" rel="noreferrer" style={{display:'inline-block',marginTop:18,borderBottom:'1px solid #6f2934',paddingBottom:5,color:'#6f2934',fontWeight:700}}>Explore Prudent Systems →</a>
+              <p style={{fontSize:'.8rem',lineHeight:1.65,color:'#67615b'}}>Product access is currently limited to review and validation.</p>
             </div>
           </div>
         </section>
@@ -513,7 +513,7 @@ export default function Home() {
 
           <div className="about-right">
             <p className="about-lead">
-              Founded in Chicago in 2026, Queenan Capital is an independent holding company. Our current technology focus connects Prudent Systems, COEUS and Endeavour across financial applications, research and computation. Waterline Intel and Queenan Alpha remain earlier portfolio initiatives.
+              Founded in Chicago in 2026, Queenan Capital is an independent holding company. Our current technology focus is Prudent Systems, with Endeavour as its first application and COEUS as our internal research and engineering program. Waterline Intel and Queenan Alpha remain earlier portfolio initiatives.
             </p>
             <div className="about-data">
               <div><span>Founded</span><strong>2026</strong></div>
