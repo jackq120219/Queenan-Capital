@@ -43,7 +43,7 @@ test('new initiatives have honest maturity descriptions', () => {
   assert.match(orbit, /COEUS/);
   assert.match(orbit, /name: 'Prudent Systems'/);
   assert.match(orbit, /name: 'Endeavour'/);
-  assert.match(orbit, /Queenan Alpha remain in the broader portfolio/);
+  assert.match(orbit, /Queenan Alpha remains in the broader portfolio/);
 });
 
 test('first letter is dated, linked, and avoids fintech launch claims', () => {
@@ -68,4 +68,13 @@ test('Prudent is featured before the earlier operating project', () => {
   }
   assert.match(home, /Technical and commercial validation are ongoing/);
   assert.match(layout, /'Prudent Systems'/);
+});
+
+test('Waterline retains an interactive operating-field node alongside the new technology focus', () => {
+  assert.match(orbit, /key: 'waterline'/);
+  assert.match(orbit, /name: 'Waterline Intel'/);
+  assert.match(orbit, /href: 'https:\/\/waterlineintel\.com\//);
+  assert.match(orbit, /waterline: styles\.waterlineNode/);
+  assert.match(orbit, /waterline: 'M500/);
+  assert.match(orbit, /stage: 'operating'/);
 });
