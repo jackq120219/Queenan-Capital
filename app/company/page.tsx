@@ -22,11 +22,11 @@ const cardStyle: React.CSSProperties = {
 };
 
 const operatingCompanies = [
-  { name: 'Prudent Systems', href: 'https://prudent.systems/', copy: 'Financial decision-support application in development, drawing on internal research and computation.' },
+  { name: 'Prudent Systems', href: null, copy: 'Proposed computational technology brand of Queenan Capital LLC; Endeavour is its first application.' },
   { name: 'Waterline Intel', href: 'https://waterlineintel.com/', copy: 'Commercial freight intelligence and logistics decision support.' },
   { name: 'COEUS', href: null, copy: 'Internal research and engineering program developing and verifying technology.' },
   { name: 'Queenan Alpha', href: null, copy: 'Quantitative software developing market-data pipelines, predictive models and backtesting tools.' },
-  { name: 'Project Endeavour', href: null, copy: 'Financial computation and verification technology in development.' },
+  { name: 'Project Endeavour', href: null, copy: 'Initial Prudent Systems application for financial software assurance, in development.' },
 ];
 
 export default function CompanyPage() {
