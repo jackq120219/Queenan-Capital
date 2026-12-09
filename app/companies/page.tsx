@@ -19,12 +19,12 @@ export const metadata: Metadata = {
 const companies = [
   {
     name: 'Prudent Systems',
-    href: 'https://prudent.systems/',
+    href: null,
     logo: null,
-    category: 'Financial decision systems · In development',
-    description: 'A developing financial decision-support application that brings rigorous analysis and computational research into practical user workflows. Product and commercial validation are ongoing.',
-    focus: 'Financial modeling, scenario evaluation and decision support',
-    operatingQuestion: 'How can financial teams make complex decisions with more useful and defensible analysis?',
+    category: 'Computational technology brand · In development',
+    description: 'A proposed technology brand of Queenan Capital LLC focused on examining financial calculations against explicit mathematical references. Endeavour is its first application; product and commercial validation continue.',
+    focus: 'Financial software assurance and computational verification',
+    operatingQuestion: 'How can numerical financial results be examined against explicit references?',
   },
   {
     name: 'Waterline Intel',
@@ -58,7 +58,7 @@ const companies = [
     href: null,
     logo: null,
     category: 'Financial computation · Technical development',
-    description: 'A technology initiative developing financial computation and independently verifiable results, intended for integration into Prudent Systems and potential standalone commercial use. Technical and commercial validation continue.',
+    description: 'The initial application of Prudent Systems, a financial software assurance workbench for numerical reference comparison and exception reporting. Technical and commercial validation continue.',
     focus: 'Financial computation, optimization and verification',
     operatingQuestion: 'How can financial computations be made more efficient and reproducible?',
   },
